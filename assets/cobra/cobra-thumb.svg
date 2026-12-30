@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#08140d"/>
+      <stop offset="1" stop-color="#020604"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="720" height="440" fill="url(#bg)"/>
+  <g stroke="#235b35" stroke-opacity=".45" stroke-width="2">
+    <path d="M0 55h720M0 110h720M0 165h720M0 220h720M0 275h720M0 330h720M0 385h720"/>
+    <path d="M60 0v440M120 0v440M180 0v440M240 0v440M300 0v440M360 0v440M420 0v440M480 0v440M540 0v440M600 0v440M660 0v440"/>
+  </g>
+  <path d="M165 330h90v-55h110v-55h110v-55h75" fill="none" stroke="#69ff9a" stroke-linecap="square" stroke-width="32" filter="url(#glow)"/>
+  <path d="M165 330h90v-55h110v-55h110v-55h75" fill="none" stroke="#d8ffe1" stroke-linecap="square" stroke-width="14"/>
+  <rect x="521" y="139" width="38" height="38" rx="4" fill="#ff5959" filter="url(#glow)"/>
+  <rect x="521" y="139" width="38" height="38" rx="4" fill="#ff7777"/>
+</svg>

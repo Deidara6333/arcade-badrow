@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#05070c">
+    <title>TRON — Light Cycle Duo</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <main class="arcade">
+      <header class="arcade-header">
+        <p class="eyebrow"><span class="status-light"></span> SISTEMA ONLINE <span>·</span> ARCADE 01</p>
+        <h1>TRON</h1>
+        <p class="subtitle">LIGHT CYCLE <span>//</span> DUO</p>
+      </header>
+
+      <section class="game-shell" aria-label="Jogo TRON">
+        <div class="game-toolbar">
+          <a class="gallery-link" href="../index.html">‹ GALERIA</a>
+          <span class="arena-label">ARENA <span>//</span> 800 × 600</span>
+          <button id="fullscreen-toggle" type="button" aria-label="Abrir jogo em tela cheia">
+            TELA CHEIA
+          </button>
+        </div>
+        <div class="stage">
+          <canvas id="game" width="800" height="600" aria-label="Arena do TRON">
+            Seu navegador precisa oferecer suporte a canvas para jogar.
+          </canvas>
+
+          <section id="menu" class="overlay" aria-labelledby="menu-title">
+            <img class="game-logo" src="../assets/Screenshot%202025-12-05%20123747.png" alt="">
+            <h2 id="menu-title">Escolha como jogar</h2>
+            <button type="button" class="mode-button" data-mode="human">
+              1 · Dois jogadores
+            </button>
+            <button type="button" class="mode-button" data-mode="bot">
+              2 · Contra o computador
+            </button>
+            <p class="menu-help">Você também pode usar as teclas 1 e 2.</p>
+          </section>
+
+          <section id="game-over" class="overlay" aria-live="polite" hidden>
+            <h2 id="result-title"></h2>
+            <p id="result-time" class="result-line"></p>
+            <p id="result-record" class="result-line"></p>
+            <button id="restart" type="button" class="mode-button">Jogar novamente (R)</button>
+            <button id="back-to-menu" type="button" class="text-button">Menu principal (M)</button>
+          </section>
+        </div>
+
+        <div id="touch-controls" class="touch-controls" hidden>
+          <div class="touch-player">
+            <span class="player-label blue-label">Jogador azul</span>
+            <div class="direction-pad" aria-label="Controles do jogador azul">
+              <button type="button" data-player="1" data-direction="up" aria-label="Azul para cima">↑</button>
+              <button type="button" data-player="1" data-direction="left" aria-label="Azul para esquerda">←</button>
+              <button type="button" data-player="1" data-direction="down" aria-label="Azul para baixo">↓</button>
+              <button type="button" data-player="1" data-direction="right" aria-label="Azul para direita">→</button>
+            </div>
+          </div>
+          <div id="orange-pad" class="touch-player" hidden>
+            <span class="player-label orange-label">Jogador laranja</span>
+            <div class="direction-pad" aria-label="Controles do jogador laranja">
+              <button type="button" data-player="2" data-direction="up" aria-label="Laranja para cima">↑</button>
+              <button type="button" data-player="2" data-direction="left" aria-label="Laranja para esquerda">←</button>
+              <button type="button" data-player="2" data-direction="down" aria-label="Laranja para baixo">↓</button>
+              <button type="button" data-player="2" data-direction="right" aria-label="Laranja para direita">→</button>
+            </div>
+          </div>
+        </div>
+
+        <p id="audio-status" class="audio-status" aria-live="polite"></p>
+      </section>
+
+      <footer class="controls">
+        <p><span class="blue-label">Azul</span> · setas do teclado</p>
+        <p><span class="orange-label">Laranja</span> · W A S D</p>
+        <p>Escape · voltar ao menu</p>
+      </footer>
+    </main>
+    <script src="../game.js" defer></script>
+  </body>
+</html>

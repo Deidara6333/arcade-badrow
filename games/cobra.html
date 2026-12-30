@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#05070c">
+    <title>COBRA — Arcade</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="cobra.css">
+  </head>
+  <body class="cobra-page">
+    <main class="arcade">
+      <header class="arcade-header">
+        <p class="eyebrow"><span class="status-light"></span> SISTEMA ONLINE <span>·</span> ARCADE 02</p>
+        <h1>COBRA</h1>
+        <p class="subtitle">SNAKE <span>//</span> SURVIVAL</p>
+      </header>
+
+      <section class="game-shell cobra-shell" aria-label="Jogo Cobra">
+        <div class="game-toolbar">
+          <a class="gallery-link" href="../index.html">‹ GALERIA</a>
+          <span class="arena-label">ARENA <span>//</span> 600 × 400</span>
+          <div class="cobra-toolbar-actions">
+            <button id="audio-toggle" type="button" aria-pressed="true">SOM: LIGADO</button>
+            <button id="fullscreen-toggle" type="button" aria-label="Abrir jogo em tela cheia">TELA CHEIA</button>
+          </div>
+        </div>
+        <div class="stage cobra-stage">
+          <canvas id="game" width="600" height="400" aria-label="Arena da Cobra">
+            Seu navegador precisa oferecer suporte a canvas para jogar.
+          </canvas>
+
+          <section id="menu" class="overlay" aria-labelledby="menu-title">
+            <h2 id="menu-title">PRONTO PARA JOGAR?</h2>
+            <p class="cobra-instructions">Use as setas para guiar a cobra e comer a comida.</p>
+            <button id="start-game" type="button" class="mode-button">INICIAR PARTIDA</button>
+            <p class="menu-help">A cobra começa a se mover quando você escolher uma direção.</p>
+          </section>
+
+          <section id="game-over" class="overlay" aria-live="polite" hidden>
+            <h2 id="result-title">FIM DE JOGO</h2>
+            <p id="result-score" class="result-line"></p>
+            <button id="restart" type="button" class="mode-button">JOGAR NOVAMENTE (R)</button>
+            <a class="text-button cobra-gallery-button" href="../index.html">VOLTAR À GALERIA (Q)</a>
+          </section>
+        </div>
+
+        <div id="touch-controls" class="touch-controls cobra-touch-controls">
+          <div class="touch-player">
+            <span class="player-label green-label">CONTROLES</span>
+            <div class="direction-pad" aria-label="Controles direcionais">
+              <button type="button" data-direction="up" aria-label="Para cima">↑</button>
+              <button type="button" data-direction="left" aria-label="Para esquerda">←</button>
+              <button type="button" data-direction="down" aria-label="Para baixo">↓</button>
+              <button type="button" data-direction="right" aria-label="Para direita">→</button>
+            </div>
+          </div>
+        </div>
+
+        <p id="audio-status" class="audio-status" aria-live="polite"></p>
+      </section>
+
+      <footer class="controls">
+        <p><span class="green-label">Setas</span> · mover</p>
+        <p><span class="green-label">R</span> · jogar novamente</p>
+        <p><span class="green-label">Q</span> · galeria</p>
+      </footer>
+    </main>
+    <script src="../cobra.js" defer></script>
+  </body>
+</html>

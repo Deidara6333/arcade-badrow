@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#05070c">
+    <title>NÚMERO MÁGICO — Arcade</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="numero-magico.css">
+  </head>
+  <body class="number-page">
+    <main class="arcade">
+      <header class="arcade-header">
+        <p class="eyebrow"><span class="status-light"></span> SISTEMA ONLINE <span>·</span> ARCADE 03</p>
+        <h1>NÚMERO MÁGICO</h1>
+        <p class="subtitle">ADIVINHAÇÃO <span>//</span> 1—100</p>
+      </header>
+
+      <section class="game-shell number-shell" aria-label="Jogo Número Mágico">
+        <div class="game-toolbar">
+          <a class="gallery-link" href="../index.html">‹ GALERIA</a>
+          <span class="arena-label">TERMINAL <span>//</span> 01—100</span>
+          <div class="number-toolbar-actions">
+            <button id="audio-toggle" type="button" aria-pressed="true">SOM: LIGADO</button>
+            <button id="new-game" type="button" class="new-game-button">NOVO NÚMERO</button>
+          </div>
+        </div>
+
+        <div class="number-stage">
+          <div class="number-display" aria-live="polite">
+            <p class="display-label">NÚMERO MISTERIOSO</p>
+            <output id="number-mask">??</output>
+          </div>
+          <p class="number-instructions">O computador escolheu um número de 1 a 100. Tente descobrir qual é.</p>
+
+          <form id="guess-form" novalidate>
+            <label for="guess">SEU PALPITE</label>
+            <div class="guess-row">
+              <input id="guess" type="text" inputmode="numeric" autocomplete="off" aria-describedby="feedback">
+              <button type="submit" class="guess-button">CHUTAR</button>
+            </div>
+          </form>
+
+          <p id="feedback" class="number-feedback" role="status" aria-live="polite">
+            Digite um número entre 1 e 100 para começar.
+          </p>
+          <p class="attempt-counter">TENTATIVAS <span id="attempts">0</span></p>
+        </div>
+        <p id="audio-status" class="audio-status" aria-live="polite"></p>
+      </section>
+
+      <footer class="controls">
+        <p>Dica · cada palpite diz se o número secreto é maior ou menor</p>
+        <p>Sem limite de tentativas</p>
+      </footer>
+    </main>
+    <script src="numero-magico.js" defer></script>
+  </body>
+</html>

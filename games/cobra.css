@@ -1,0 +1,104 @@
+.cobra-instructions {
+  max-width: 460px;
+  margin: 0;
+  color: #b7c9c1;
+  font-family: system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.green-label {
+  color: #69ff9a;
+}
+
+.cobra-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.cobra-page #audio-toggle {
+  min-height: 28px;
+  border: 1px solid #347d4a;
+  border-radius: 2px;
+  padding: 5px 8px;
+  background: #06120a;
+  color: #a4d8b2;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 7px;
+  letter-spacing: 0.04em;
+}
+
+.cobra-page #audio-toggle:hover,
+.cobra-page #audio-toggle:focus-visible {
+  border-color: #69ff9a;
+  box-shadow: 0 0 12px rgb(105 255 154 / 22%);
+  outline: none;
+}
+
+.cobra-stage canvas {
+  aspect-ratio: 3 / 2;
+}
+
+.cobra-stage .overlay {
+  background:
+    linear-gradient(135deg, rgb(0 18 10 / 94%), rgb(0 0 0 / 88%) 54%, rgb(12 17 4 / 92%));
+}
+
+.cobra-stage .overlay::before {
+  border-color: rgb(105 255 154 / 15%);
+}
+
+.cobra-stage .mode-button {
+  border-color: #347d4a;
+  background: linear-gradient(90deg, rgb(39 166 75 / 14%), rgb(0 18 8 / 90%));
+  color: #79ffa2;
+  text-shadow: 0 0 8px rgb(105 255 154 / 45%);
+}
+
+.cobra-stage .mode-button:hover,
+.cobra-stage .mode-button:focus-visible {
+  border-color: #69ff9a;
+  background: linear-gradient(90deg, rgb(39 166 75 / 24%), rgb(0 24 10 / 95%));
+  box-shadow: 0 0 16px rgb(105 255 154 / 20%);
+}
+
+.cobra-stage .text-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.cobra-touch-controls {
+  justify-content: center;
+}
+
+.cobra-page .game-shell:fullscreen .cobra-stage {
+  width: min(calc(100vw - 24px), calc((100dvh - 190px) * 3 / 2));
+}
+
+.cobra-page .game-shell:fullscreen .cobra-touch-controls {
+  width: 220px;
+}
+
+@media (max-width: 560px) {
+  .cobra-instructions {
+    font-size: 12px;
+  }
+
+  .cobra-page .game-shell:fullscreen .cobra-stage {
+    width: min(calc(100vw - 16px), calc((100dvh - 174px) * 3 / 2));
+  }
+
+  .cobra-toolbar-actions {
+    gap: 4px;
+  }
+
+  .cobra-page #audio-toggle {
+    padding: 5px 6px;
+    font-size: 6px;
+  }
+}

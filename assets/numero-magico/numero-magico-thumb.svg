@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440">
+  <defs>
+    <linearGradient id="terminal" x2="0" y2="1">
+      <stop stop-color="#161206"/>
+      <stop offset="1" stop-color="#050604"/>
+    </linearGradient>
+    <filter id="gold-glow">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="720" height="440" fill="#030504"/>
+  <g stroke="#79602b" stroke-opacity=".22">
+    <path d="M0 55h720M0 110h720M0 165h720M0 220h720M0 275h720M0 330h720M0 385h720"/>
+    <path d="M60 0v440M120 0v440M180 0v440M240 0v440M300 0v440M360 0v440M420 0v440M480 0v440M540 0v440M600 0v440M660 0v440"/>
+  </g>
+  <rect x="134" y="75" width="452" height="290" rx="4" fill="url(#terminal)" stroke="#947331" stroke-width="3"/>
+  <path d="M165 112h92M165 130h145" stroke="#8e7c4c" stroke-width="5" stroke-linecap="square"/>
+  <text x="360" y="285" fill="#f0ca6c" filter="url(#gold-glow)" font-family="monospace" font-size="122" font-weight="700" text-anchor="middle">??</text>
+  <text x="360" y="328" fill="#b09a60" font-family="monospace" font-size="18" letter-spacing="4" text-anchor="middle">1 — 100</text>
+</svg>
